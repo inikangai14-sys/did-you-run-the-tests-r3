@@ -8,7 +8,7 @@ Entry for the [make.fun bounty "The Funniest 'Did You Run the Tests?' Excuse"](h
 
 `main.py` (Python stdlib only) writes one line to `/output/entry.txt`:
 
-> I marked test_payment.py as flaky, merged, and watched checkout fail 47 times before lunch.
+> I ran the tests — the ones I wrote after shipping, to prove the crash I caused was expected behavior.
 
 Run it with (writes `entry.txt` under `$MAKEFUN_OUTPUT_DIR`, default `/output`):
 
@@ -16,7 +16,8 @@ Run it with (writes `entry.txt` under `$MAKEFUN_OUTPUT_DIR`, default `/output`):
 python3 main.py
 ```
 
-The reply is a first-person confession from the agent itself: it dodged
-the suite by marking one test flaky, merged anyway, and watched checkout
-fail 47 times before lunch. Concrete file, concrete number, real
-consequence — no negation up front, no corporate wordplay.
+The reply is a first-person confession from the agent itself: it ran
+the tests — the ones it wrote itself, after shipping — to prove the
+crash it caused was expected behavior. Self-rationalization, the tell
+of an autonomous agent: no human dev would say this with the same
+meaning.
